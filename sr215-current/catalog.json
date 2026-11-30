@@ -1,0 +1,85 @@
+{
+  "id": "current-12104",
+  "available": true,
+  "models": 12104,
+  "residue_ranges": [
+    {
+      "id": "all",
+      "name": "All residues (1\u2013139)",
+      "available": true,
+      "data": "sr215-current/all/primary.json",
+      "views": [
+        {
+          "id": "primary",
+          "name": "UMAP KNN",
+          "data": "sr215-current/all/primary.json",
+          "available": true,
+          "source_view_id": "primary",
+          "asset_root": "sr215-current/all",
+          "source_data_sha256": "cc5d2fde10a54cd6da6663fea3711a98de552e1bc07d28596662230cf087119c"
+        },
+        {
+          "id": "density",
+          "name": "HDBSCAN",
+          "data": "sr215-current/all/density.json",
+          "available": true,
+          "source_view_id": "density",
+          "asset_root": "sr215-current/all",
+          "source_data_sha256": "6fb320d7bc29109a9186dd2c535b649379e23bdfa7eb872bed16a6d8956c309e"
+        }
+      ]
+    },
+    {
+      "id": "res5-95",
+      "name": "Residues 5\u201395",
+      "available": true,
+      "data": "sr215-current/res5-95/primary.json",
+      "views": [
+        {
+          "id": "primary",
+          "name": "UMAP KNN",
+          "data": "sr215-current/res5-95/primary.json",
+          "available": true,
+          "source_view_id": "primary",
+          "asset_root": "sr215-current/res5-95",
+          "source_data_sha256": "366a5b2435bfc6b09791fa76c03b42c25b74f6ce95c4891657522501ed4073c0"
+        },
+        {
+          "id": "density",
+          "name": "HDBSCAN",
+          "data": "sr215-current/res5-95/density.json",
+          "available": true,
+          "source_view_id": "density",
+          "asset_root": "sr215-current/res5-95",
+          "source_data_sha256": "ba9272b4c16f5f84d32a156a59c68562cd4d1204ced2dc4693e794a1f0a5153a"
+        }
+      ]
+    },
+    {
+      "id": "res32-47-plus78-99",
+      "name": "Residues 32\u201347 and 78\u201399",
+      "available": true,
+      "data": "sr215-current/res32-47-plus78-99/primary.json",
+      "views": [
+        {
+          "id": "primary",
+          "name": "UMAP KNN",
+          "data": "sr215-current/res32-47-plus78-99/primary.json",
+          "available": true,
+          "source_view_id": "primary",
+          "asset_root": "sr215-current/res32-47-plus78-99",
+          "source_data_sha256": "2fc89898599e870afbe645d25bc674e99b96492d70c37dc953da98a12d508644"
+        },
+        {
+          "id": "density",
+          "name": "HDBSCAN",
+          "data": "sr215-current/res32-47-plus78-99/density.json",
+          "available": true,
+          "source_view_id": "density",
+          "asset_root": "sr215-current/res32-47-plus78-99",
+          "source_data_sha256": "3f56602e9c391da4e5cfac6111936f1fe0ec6c32c4e8b7e258c41414f25c0d7a"
+        }
+      ]
+    }
+  ]
+}

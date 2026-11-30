@@ -101,6 +101,7 @@ nav#targets{display:flex;gap:6px;flex-wrap:wrap;padding:0 0 10px;margin:0 0 14px
 
 /* Scientific feature selection stays distinct from molecular display clipping. */
 .explorer-controls{grid-template-columns:minmax(0,1.4fr) minmax(0,.9fr) minmax(0,1fr) auto}.range-note{font-size:11px;margin:0;padding:6px 12px;background:var(--paper);border-bottom:1px solid var(--line)}
+@media(min-width:1101px){.explorer-controls:has(>#modelCohortLabel:not([hidden])){grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr) minmax(0,1.1fr) minmax(0,1.3fr) auto}}
 @media(max-width:1100px){.explorer-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}.explorer-controls>#analysisViewLabel{grid-column:1/-1}.explorer-controls>#residueRangeLabel{grid-column:1}.explorer-controls>label:has(#color){grid-column:2}}
 @media(max-width:699px){.explorer-controls{grid-template-columns:minmax(0,1fr) auto}.explorer-controls>#residueRangeLabel,.explorer-controls>#analysisViewLabel{grid-column:1/-1}.explorer-controls>label:has(#color){grid-column:1}.range-note{padding:6px 8px;font-size:10px}}
 
@@ -151,3 +152,53 @@ nav#targets{display:flex;gap:6px;flex-wrap:wrap;padding:0 0 10px;margin:0 0 14px
 .state-ensembles td a{display:inline-block;margin:0 14px 0 0;padding:4px 0;font-size:12px}
 .state-ensembles a[aria-disabled="true"]{opacity:.5;pointer-events:none}
 @media(max-width:699px){.tm-state-controls>.tm-method-choices{flex:1 1 100%}#tmStateEnsembleLink{margin-left:0}.state-ensembles .section-heading{gap:5px}.state-ensembles td a{margin-right:9px}.state-ensembles th,.state-ensembles td{padding:8px}}
+
+.rpf-comparison{margin:30px 0;padding:20px 0;border-top:1px solid #e5e5de}.rpf-scatter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.rpf-scatter-grid section{min-width:0}.rpf-scatter-grid h3{font-size:14px;margin:8px 0}.rpf-scatter{height:340px;min-width:0}@media(max-width:900px){.rpf-scatter-grid{grid-template-columns:1fr}.rpf-scatter{height:360px}}
+
+.rpf-view-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.rpf-view-tabs button{border:1px solid #d8ddd7;border-radius:6px;background:#fff;padding:8px 12px;font:inherit;font-size:12px;cursor:pointer}.rpf-view-tabs button[aria-selected=true]{background:#edf2ed;border-color:#789584;color:#213e30}.rpf-figure-links{font-size:12px}
+
+.hdb-bonsai-overview{flex:none;margin:5px 8px;font-size:10px;color:var(--muted)}
+.hdb-bonsai-overview:has(>p[hidden]){display:none}
+.hdb-bonsai-overview summary{cursor:pointer}.hdb-bonsai-overview p{margin:6px 0}
+
+.rpf-preparation{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 8px;padding:0;border:0;font-size:12px}
+.rpf-preparation legend{font-weight:700;margin-bottom:6px}.rpf-preparation label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.rpf-preparation input{accent-color:var(--red);margin:0}
+
+/* Metric controls stay with the structure; the canvas retains the flexible space. */
+.structure-frame-controls,.structure-opacity,.structure-metric-legend{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;font-size:11px;margin:4px 0;flex-shrink:0}
+.structure-frame-controls label{display:flex;align-items:center;gap:.35rem}.structure-frame-controls label:first-child{min-width:180px;flex:1}.structure-frame-controls label>span{white-space:nowrap}.structure-frame-controls select{max-width:100%;min-width:0;width:100%}.structure-focus{white-space:nowrap}.structure-opacity input{width:65px}.structure-frame-controls .structure-opacity{white-space:nowrap}.structure-metric-legend .structure-metric-scale{display:inline-block;width:7rem;height:.55rem;border:1px solid #ddd}.structure-metric-legend i{display:inline-block;width:.6rem;height:.6rem;margin-right:.25rem}.structure-metric-legend[hidden],.structure-frame-controls[hidden],.structure-opacity[hidden]{display:none}
+
+.structure-display-mode{display:inline-flex;flex-shrink:0;gap:0}.structure-display-mode button{font-size:11px;padding:5px 8px;border-radius:0}.structure-display-mode button+button{border-left:0}.structure-display-mode button[aria-pressed=true]{background:#fff0f2;color:var(--red);border-color:var(--red)}.structure-frame-controls #structureFrameLabel{flex:1 1 180px;min-width:0}.structure-display-mode[hidden]{display:none}
+
+.explorer-clear-actions{display:flex;flex-wrap:wrap;gap:5px;align-items:end;min-width:0}.explorer-clear-actions button{white-space:nowrap}
+
+[data-state-sample-hover=true] .hoverlayer .hovertext path{stroke-width:2px!important}[data-state-sample-hover=true] .nsewdrag{cursor:pointer!important}
+
+.current-sr215 .structure-display-controls,
+.current-sr215 #structureScopeNote,
+.current-sr215 #structureHint,
+.current-sr215 .structure-downloads,
+.current-sr215 #bonsaiTab,
+.current-sr215 #bonsaiPanel,
+.current-sr215 .archived-view-copy,
+.current-sr215 #ensembleDownloadsHeading,
+.current-sr215 #clusterRows td:last-child {display:none}
+.current-sr215.private-state-cohort #bonsaiTab {display:block}
+.current-sr215.private-state-cohort #bonsaiPanel {display:flex}
+.current-sr215 #comparisonScreen .molecular {height:auto;position:relative}
+.current-sr215 #comparisonScreen #molecule {
+ position:absolute;top:0;left:0;width:2px;height:2px;min-height:2px;visibility:hidden;pointer-events:none;
+}
+.current-view-copy {display:none}
+.current-sr215 .current-view-copy {display:block}
+
+.seed-comparison .panel-body {padding:16px}
+.seed-comparison h2 {margin:0 0 .5rem}
+.seed-comparison-controls {display:flex;flex-wrap:wrap;gap:.65rem 1rem}
+.seed-comparison-controls label {display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.seed-comparison-table caption {text-align:left;font-weight:650;padding:.5rem .65rem}
+.seed-comparison-table td {font-variant-numeric:tabular-nums}
+.seed-comparison-table th,.seed-comparison-table td {white-space:nowrap}
+
+.current-sr215.private-state-cohort #ensembleDownloadsHeading,.current-sr215.private-state-cohort #clusterRows td:last-child{display:table-cell}

@@ -79,6 +79,7 @@
   $('bonsaiPanel').hidden=!available;$('bonsaiTab').hidden=!available;
   if(featured==='bonsai'&&!available)feature('umap');
  });
+ window.addEventListener('atlas:bonsai',event=>{const available=!!event.detail.available;$('bonsaiPanel').hidden=!available;$('bonsaiTab').hidden=!available;if(featured==='bonsai'&&!available)feature('umap')});
  document.addEventListener('DOMContentLoaded',()=>{
   for(const button of document.querySelectorAll('[data-feature]'))button.addEventListener('click',()=>{
    const view=button.dataset.feature;
@@ -119,7 +120,7 @@
   });
   document.addEventListener('click',event=>{
    const link=event.target.closest('a[href^="#"]');if(!link)return;
-   const target=$(link.hash.slice(1));if(target?.matches('details')){target.open=true;resize()}
+   const target=$(link.hash.slice(1));if(target){event.preventDefault();showSection(target);resize()}
   });
   window.addEventListener('hashchange',()=>{if(decodeURIComponent(location.hash.slice(1)).split('?')[0]!==currentTarget)restore()});
   const explorer=$('clusterExplorer'),heading=explorer.querySelector(':scope > summary');
